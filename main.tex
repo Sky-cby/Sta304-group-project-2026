@@ -1,0 +1,57 @@
+\documentclass[12pt]{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+
+\usepackage{enumitem}
+\setlist[itemize]{nosep, leftmargin=1.5em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setmainfont{Times New Roman}
+
+\title{STA304 Project Proposal}
+\author{
+\textbf{GAEDSVY}\\Xuanzeng Wu, Yixiong Wang, Boyuan Chen, \\Ege Aydeniz, Tianhao Yu, Vincent Chen}
+\date{September 2026}
+
+\begin{document}
+\maketitle
+
+\textbf{Proposal Title:}
+AI-Assisted Study Time and Academic Performance Among STA304H5 Students
+
+\textbf{Research Questions:}
+\begin{itemize}
+    \item RQ1: Is the proportion of study time involving AI use associated with GPA in winter 2026 term?
+    \item RQ2: Does term GPA differ by student's primary purpose of using AI?
+\end{itemize}
+
+\textbf{Target Population:}
+Fall 2026 STA304H5 Students
+
+\textbf{Sampling Method:}
+We will use simple random sampling (SRS). Assuming each student in STA304H5 will have an equal probability of selection and will receive an invitation to participate via announcement.
+
+\textbf{Data Collection Methodology:}
+We will use a brief online questionnaire to collect the following information for Winter 2026:
+\begin{itemize}
+    \item Total weekly study hours.
+    \item Term GPA on the 0.0--4.0 scale.
+    \item Average weekly study hours involving AI usage.
+    \item Primary AI-use purpose: understanding concepts, generating practice questions, completing course work, etc.
+\end{itemize}
+
+\textbf{Simple Statistical Test:}
+\begin{itemize}
+    \item Descriptive statistics and scatterplots. This will be used to summarize the data. We use a simple linear regression model to obtain the correlation coefficient and assess the correlation between the proportion of AI use and students' GPA in the winter term.
+    \item Boxplots. This will be used to compare GPA distributions across primary AI-use purposes. We will obtain relevant information regarding average GPA and its dispersion from the boxplots.
+    \item Bar Charts. This will be used to compare the proportion across primary AI-use purposes. 
+    \item Hypothesis Test. We also use hypothesis test for the slope of the regression line (i.e. $\beta_1$). This will be used to determine whether there exists evidence of a linear association.
+\end{itemize}
+
+\clearpage
+\textbf{Advanced Statistical Test:}
+Multiple Linear Regression. We examine the effects by both the coefficients of AI-use proportions ($\beta_1$) and study hours ($\beta_2$), and analyze their impact on students' academic performance (GPA).
+    
+
+\end{document}
