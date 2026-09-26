@@ -2,7 +2,8 @@
 \usepackage{graphicx}
 \usepackage[margin=1in]{geometry}
 \usepackage{fontspec}
-
+\usepackage{setspace}
+\doublespacing
 \usepackage{enumitem}
 \setlist[itemize]{nosep, leftmargin=1.5em}
 \setlength{\parindent}{0pt}
@@ -15,6 +16,7 @@
 \date{September 2026}
 
 \begin{document}
+\begin{doublespace}
 \maketitle
 
 \textbf{Proposal Title:}
@@ -22,36 +24,38 @@ AI-Assisted Study Time and Academic Performance Among STA304H5 Students
 
 \textbf{Research Questions:}
 \begin{itemize}
-    \item RQ1: Is the proportion of study time involving AI use associated with GPA in winter 2026 term?
-    \item RQ2: Does term GPA differ by student's primary purpose of using AI?
+    \item RQ1: Is the proportion of study time involving AI use associated with GPA during the winter 2026 term?
+    \item RQ2: Does term GPA differ according to the student's primary purpose for using AI?
+    \item RQ3: Do students have different study hours and AI-assisted study proportions during term-test weeks compared with their whole-term weekly averages?
 \end{itemize}
 
 \textbf{Target Population:}
 Fall 2026 STA304H5 Students
 
 \textbf{Sampling Method:}
-We will use simple random sampling (SRS). Assuming each student in STA304H5 will have an equal probability of selection and will receive an invitation to participate via announcement.
+We will use simple random sampling (SRS). We assume each student in STA304H5 has an equal probability of being selected. Selected students will receive an invitation to participate through an announcement.
 
 \textbf{Data Collection Methodology:}
-We will use a brief online questionnaire to collect the following information for Winter 2026:
+We will use a brief online questionnaire to collect the following information for the winter 2026 term:
 \begin{itemize}
     \item Total weekly study hours.
     \item Term GPA on the 0.0--4.0 scale.
-    \item Average weekly study hours involving AI usage.
-    \item Primary AI-use purpose: understanding concepts, generating practice questions, completing course work, etc.
+    \item Average weekly study hours involving AI use.
+    \item Primary purpose of AI use: understanding concepts, generating practice questions, completing coursework, etc.
 \end{itemize}
 
 \textbf{Simple Statistical Test:}
 \begin{itemize}
-    \item Descriptive statistics and scatterplots. This will be used to summarize the data. We use a simple linear regression model to obtain the correlation coefficient and assess the correlation between the proportion of AI use and students' GPA in the winter term.
-    \item Boxplots. This will be used to compare GPA distributions across primary AI-use purposes. We will obtain relevant information regarding average GPA and its dispersion from the boxplots.
-    \item Bar Charts. This will be used to compare the proportion across primary AI-use purposes. 
-    \item Hypothesis Test. We also use hypothesis test for the slope of the regression line (i.e. $\beta_1$). This will be used to determine whether there exists evidence of a linear association.
+    \item Descriptive statistics and scatterplots. This will be used to summarize and visualize the data. We obtain the correlation coefficient and employ a simple linear regression model to assess the linear association between the proportion of study time involving AI use and students' GPA during the winter term.
+    \item Boxplots. These will be used to compare the distributions of GPA across primary AI-use purposes. We will obtain relevant information regarding the median, variability, and outliers across groups.
+    \item Bar Charts. These will be used to compare the proportion of study time involving AI use across different purposes. 
+    \item Hypothesis Test. We also conduct a hypothesis test for the slope of the regression line ($\beta_1$). This will be used to determine whether there is sufficient evidence of a linear association between the proportion of study time involving AI use and GPA, etc.
 \end{itemize}
 
-\clearpage
 \textbf{Advanced Statistical Test:}
-Multiple Linear Regression. We examine the effects by both the coefficients of AI-use proportions ($\beta_1$) and study hours ($\beta_2$), and analyze their impact on students' academic performance (GPA).
-    
-
+\begin{itemize}
+    \item Multiple Linear Regression. We will examine the association between students' GPA and the proportion of study time involving AI use and total study hours.
+    \item Analysis of Variance (ANOVA). We will start by defining the average GPA of students corresponding to each purpose of AI use as a group. We examine the variation between the average GPA of each group. This determines whether at least one group mean of GPA differs.
+\end{itemize}
+\end{doublespace}
 \end{document}
