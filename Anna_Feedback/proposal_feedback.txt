@@ -1,0 +1,18 @@
+You will need to email me when you have changed your survey for me to post on Piazza.
+
+Disclaimer: in the process of constructing feedback, I recorded my audio and got AI to rephrase my feedback in a concise, clear manner so that I can mark faster + you get more detailed feedback. I did not run any of the assignments through AI.
+
+Survey introduction
+You state that responses will be confidential. Please avoid that wording, because it does not accurately describe how the responses are handled. It is enough to say that you will not collect names, student numbers, or email addresses.
+
+Simple statistical test
+Your simple test lists descriptive statistics, scatterplots, boxplots, and barplots. These are graphs and summaries, not statistical tests, and graphs alone cannot support a statistical conclusion. Please choose an actual test as your simple method.
+
+Hypothesis test
+You refer to a "hypothesis test" without naming it. That is too general, since every statistical test is a hypothesis test. It sounds like you mean simple linear regression, so please name it as such.
+
+Simple and multiple linear regression
+You plan to use multiple linear regression, so you do not need simple linear regression as well. Simple linear regression is a special case of multiple linear regression. If you see an effect in the simple model that disappears in the multiple model, that tells you the effect is not strong once the other covariates are in the model.
+
+Grade:
+1/1
