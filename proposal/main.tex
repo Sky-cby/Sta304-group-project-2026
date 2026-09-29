@@ -45,16 +45,13 @@ We will use a brief online questionnaire to collect the following information fo
 \end{itemize}
 
 \textbf{Simple Statistical Test:}
-\begin{itemize}
-    \item Descriptive statistics and scatterplots. This will be used to summarize and visualize the data. We obtain the correlation coefficient and employ a simple linear regression model to assess the linear association between the proportion of study time involving AI use and students' GPA during the winter term.
-    \item Boxplots. These will be used to compare the distributions of GPA across primary AI-use purposes. We will obtain relevant information regarding the median, variability, and outliers across groups.
-    \item Bar Charts. These will be used to compare the proportion of study time involving AI use across different purposes. 
-    \item Hypothesis Test. We also conduct a hypothesis test for the slope of the regression line ($\beta_1$). This will be used to determine whether there is sufficient evidence of a linear association between the proportion of study time involving AI use and GPA, etc.
+\begin{itemize} 
+    \item Two-sample hypothesis test on paired sample proportions. We will calculate the proportions of students' study hours involving AI use during typical term weeks (excluding term-test weeks) and in term-test weeks, respectively. Next, we examine whether there is sufficient evidence to reject the null hypothesis $H_0$: the proportions of study hours involving AI use during both typical term weeks and term-test weeks are the same. Thus, we can determine whether these two proportions can be considered different as we proceed to conduct multiple linear regression.
 \end{itemize}
 
 \textbf{Advanced Statistical Test:}
 \begin{itemize}
-    \item Multiple Linear Regression. We will examine the association between students' GPA and the proportion of study time involving AI use and total study hours.
+    \item Multiple Linear Regression. We will set up the model based on the result from the hypothesis test: we determine whether to keep a single variable to represent the study hours involving AI use in general or to split it into two variables, where one represents the proportion of AI use during typical term weeks, while the other one represents the proportion of AI use during term-test weeks. In addition to this, we will have another variable representing the total study hours. We will conduct regression on these two/three variables. Then we will examine the association between the GPA of the students and the proportion of study time involving AI use and the total study hours.
     \item Analysis of Variance (ANOVA). We will start by defining the average GPA of students corresponding to each purpose of AI use as a group. We examine the variation between the average GPA of each group. This determines whether at least one group mean of GPA differs.
 \end{itemize}
 \end{doublespace}
