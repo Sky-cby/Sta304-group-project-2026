@@ -1,0 +1,33 @@
+STA304 Exploratory Data Analysis Feedback
+
+Disclaimer: in the process of constructing feedback, I recorded my audio and got AI to rephrase my feedback in a concise, clear manner so that I can mark faster + you get more detailed feedback. I did not run any of the assignments through AI.
+
+Checking model assumptions
+
+You concluded that the normality assumption is violated, citing the QQ plots. I agree for AI-assisted study hours, where the departure from the line is clear. For AI-assisted share, the QQ plot is not perfect, but it shows no S-shape or U-shape, so I would not call normality violated there. The conclusion should be limited to AI-assisted study hours.
+
+Figure 2 caption
+
+Your caption says the points are plotted at their exact values without jitter. Readers do not assume jitter was added to a plot, so you do not need to say it is absent. Jitter is only worth mentioning when you add it, and then you should explain why. This sentence can be cut.
+
+Figure 4 note
+
+The sentence under Figure 4 about the 0.05 threshold and how the main analysis retains that response is hard to follow. It reads as if you plan to run a separate main analysis, with total study hours as a coefficient and the other predictor left out. Say directly what you did with that response and what stays in the model.
+
+Figure 5 caption
+
+Your caption says no horizontal or vertical jitter or raw point overlay is used, and that any isolated outlier symbols are observed values and not fabricated points. Readers assume you did not fabricate data, so you do not need to say so. Both statements can be cut.
+
+Use of easystats
+
+Your report does not use a package from the easystats universe, and the instructions required one. Your code relies on base R, which is less efficient, and easystats would have handled much of the exploratory work in fewer lines. It is a modern tool that is worth learning for checks like these.
+
+Grade breakdown
+
+Checking Model Assumptions (0.37 / 0.4)
+Interpretation of whether the assumptions were violated (0.07 / 0.1). I deducted 0.03 because the violation was applied to both variables, but only AI-assisted study hours shows a clear departure from normality in the QQ plot.
+
+Formatting & Submission (0.15 / 0.2)
+LaTeX, easystats package, code in the appendix (0.05 / 0.1). I deducted 0.05 because the report does not use a package from the easystats universe, which was a mandatory instruction.
+
+Total (1.92 / 2)
