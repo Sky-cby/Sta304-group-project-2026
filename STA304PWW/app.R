@@ -562,11 +562,11 @@ ui <- page_fluid(
               ),
               tags$h5("Caveats (please read)"),
               tags$ul(
-                tags$li("Participation was voluntary and limited to one course, so the sample is not a true random sample of students."),
-                tags$li("Everything is self-reported (GPA, hours), so answers may be rounded or misremembered; exam-week figures are recalled after the fact."),
-                tags$li("22 students did not report a GPA; they are left out of GPA-based plots and tests only."),
-                tags$li("Some groups are very small (for example, only one student reported not using AI), so group averages can be unstable."),
-                tags$li("These are associations, not proof of causation.")
+                tags$li(tags$strong("Single-Observation Leverage in RQ1: "), "The sole valid observation with a term GPA of 0.00 (a student taking only 1.0 course who failed that course) exerts decisive leverage on the regression; excluding this single point shifts the total study-hours slope from statistically significant (p = 0.028) to non-significant (p = 0.056)."),
+                tags$li(tags$strong("Selective GPA Nonresponse: "), "22 of 89 respondents did not report a term GPA and are excluded from GPA-based plots and tests, which may introduce nonresponse bias if lower-performing students were less willing to disclose their grades."),
+                tags$li(tags$strong("Missing Non-User Baseline in RQ2: "), "The sole AI non-user in the dataset (n = 1) did not report a GPA, leaving the ANOVA without a baseline group to compare AI users against non-users."),
+                tags$li(tags$strong("Severe Group Imbalance in RQ2: "), "Among the 67 GPA-reporting respondents, 47 fall into \"Understand concepts\", whereas \"Summarize notes\" (n = 4) and \"Other\" (n = 2) have tiny sample sizes that limit equal-variance checks."),
+                tags$li(tags$strong("Retrospective Recall Inconsistency: "), "Because Fall 2026 respondents recalled study habits from Winter 2026, 13 of 81 complete cases reported a whole-term weekly average outside the range bounded by their own typical-week and exam-week hours (e.g., 4.5 whole-term hours/week despite reporting 80 typical and 96 exam-week hours).")
               ),
               tags$h5("How to use this site"),
               tags$p("Use the filters on the left to focus on a subgroup. Every plot, table, test and written interpretation updates automatically. Use the colour palette menu for a colour-blind-friendly view.")
@@ -695,11 +695,11 @@ server <- function(input, output, session) {
     d <- dat()
     if (nrow(d) == 0) return("[ no students match the filters ]")
     paste0(
-      "[ students shown        ] ", nrow(d), " of ", N_ALL, "\n",
-      "[ average term GPA      ] ", sprintf("%.2f", mean(d$term_gpa, na.rm = TRUE)), "\n",
-      "[ study hours / week    ] ", sprintf("%.1f", mean(d$study_hours_all, na.rm = TRUE)), "\n",
-      "[ AI hours / week       ] ", sprintf("%.1f", mean(d$ai_hours_all, na.rm = TRUE)), "\n",
-      "[ AI share of studying  ] ", sprintf("%.0f%%", mean(d$ai_pct_all, na.rm = TRUE))
+      "[ students shown           ] ", nrow(d), " of ", N_ALL, "\n",
+      "[ average term GPA         ] ", sprintf("%.2f", mean(d$term_gpa, na.rm = TRUE)), "\n",
+      "[ ayg. study hours / week  ] ", sprintf("%.1f", mean(d$study_hours_all, na.rm = TRUE)), "\n",
+      "[ avg. AI hours / week     ] ", sprintf("%.1f", mean(d$ai_hours_all, na.rm = TRUE)), "\n",
+      "[ avg. AI share of studying] ", sprintf("%.0f%%", mean(d$ai_pct_all, na.rm = TRUE))
     )
   })
 
