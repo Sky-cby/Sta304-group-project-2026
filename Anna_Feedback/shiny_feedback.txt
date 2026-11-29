@@ -1,0 +1,3 @@
+Total: 7 / 7
+
+Comment: You could have just said "95% confidence interval" instead of "95% plausible range". Confidence interval is the standard term, and the course has used it, so the reader gains nothing from the substitute.
